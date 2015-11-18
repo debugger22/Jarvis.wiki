@@ -1,2 +1,1 @@
-The list
-*
+The list follows :
